@@ -1,0 +1,171 @@
+-- Khởi tạo UI Rayfield
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+   Name = "Ê ý là ai hỏi á",
+   LoadingTitle = "PhongIDK",
+   LoadingSubtitle = "By Phong",
+   ConfigurationSaving = {
+      Enabled = false,
+      FolderName = nil,
+      FileName = "PhongHub"
+   },
+   Discord = {
+      Enabled = false,
+      Invite = "noinvitelink",
+      RememberJoins = true
+   },
+   KeySystem = false -- Gỡ bỏ hệ thống key nếu không cần thiết
+})
+
+------- Tạo Tabs
+local Tab1o = Window:CreateTab("Script Farm", 4483362458) -- ID icon (tùy chọn)
+local Tab2o = Window:CreateTab("Script Kaitun", 4483362458)
+local Tab3o = Window:CreateTab("Script Aim bot", 4483362458)
+
+------- BUTTONS TRONG TAB 1 (Script Farm)
+
+Tab1o:CreateButton({
+   Name = "BlueXhub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-BlueX/BlueX-Hub/refs/heads/main/Main.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Teddy Ui Banana",
+   Callback = function()
+      loadstring(game:HttpGet("https://pandadevelopment.net/virtual/file/bba12223e60c6256"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Meow",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/VanHoangIOS/MeoXHub/refs/heads/main/Main.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Major",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/sofziol1fe/Script/refs/heads/main/main.luau"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "HutaoV2",
+   Callback = function()
+      loadstring(game:HttpGet('https://raw.githubusercontent.com/HutaoHubs/Hutaohubs2.0/refs/heads/main/Bloxfruit2.lua'))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Night Hub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/WhiteX1208/Scripts/refs/heads/main/BF-Beta.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Orange Hub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/HieuDepTrai-Z/Dev_Orange/refs/heads/main/OrangeHub.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "W-azure",
+   Callback = function()
+      loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/3b2169cf53bc6104dabe8e19562e5cc2.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Gravity Hub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-GravityHub/BloxFruit/refs/heads/main/Main.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "SpeedXhub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", true))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Nak Hub",
+   Callback = function()
+      getgenv().Team = "Pirates"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Naknohack/NakHubBF/refs/heads/main/Nak%20Hub%20V2.txt"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Nak Hub Redz",
+   Callback = function()
+      getgenv().Team = "Pirates"
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Naknohack/Nakhubredz/refs/heads/main/Nakredz.txt"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Hinishi Hub",
+   Callback = function()
+      getgenv().team = "Marines" -- Marines or Pirates
+_G.Translate = "Vietnamese"
+-- Thai or Russian or Portuguese or Vietnamese
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Dev-Hinishi/Hinishi-Hub/refs/heads/main/Freemium.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "QuantumHub",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Leaf Hub",
+   Callback = function()
+      loadstring(game:HttpGet("https://leaf-zeta.onrender.com/api/script"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "ArcHub",
+   Callback = function()
+      getgenv().RaidUI = false -- For Hidden Raid Mode true = show and false = hidden
+getgenv().CustomDistance = 10 -- For Bug Can't Swipe Distance
+getgenv().ResetFirstLoad = true -- For Reset First Time Load true = yes and false = no
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ChopLoris/ArcHub/main/main.lua"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "Tsuo",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Tsuo7/TsuoHub/main/Tsuoscripts"))()
+   end,
+})
+
+Tab1o:CreateButton({
+   Name = "RubuV5",
+   Callback = function()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/Bubu2k/Rubutv/refs/heads/main/rubuhubv5.lua"))()
+   end,
+})
+
+------- BUTTONS TRONG TAB 2
+(Script Kaitun)
+
+-- Thông báo khi Script đã load xong
+Rayfield:Notify({
+   Title = "Thành Công!",
+   Content = "PhongIDK Hub đã sẵn sàng",
+   Duration = 5,
+   Image = 4483362458,
+})
